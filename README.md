@@ -10,6 +10,8 @@
 
 ![守灯人路线的第三轮转盘，指针停在失踪的姐姐](assets/main.png)
 
+**第一次玩？** 打开转盘工坊，跟着四步教程试转一次，也可以随时跳过。已有存档时不会自动弹出。点顶部问号「帮助」，随时重看教程，或搜索「存档」「分支」「导出」等问题。
+
 ## 试一试《雾海灯塔的最后一夜》
 
 1. 在浏览器打开上面的任一入口，或从本仓库 **Releases** 下载 Windows 版。体验示例无需配置 API。
@@ -31,16 +33,16 @@
 
 ### 1. 选一个 Windows 下载包
 
-打开 [2.0.0 发布页](https://github.com/TrLover1029/WheelStudio/releases/tag/v2.0.0)，展开 **Assets**。需要桌面快捷方式就选 **setup.exe**，免安装选 **portable.zip**，二选一即可。下图最下面的两项 **Source code** 仅包含展示仓库资料，不能用来安装。
+打开 [2.0.0 发布页](https://github.com/TrLover1029/WheelStudio/releases/tag/v2.0.0-help)，展开 **Assets**。需要桌面快捷方式就选 **setup.exe**，免安装选 **portable.zip**，二选一即可。下图最下面的两项 **Source code** 仅包含展示仓库资料，不能用来安装。
 
 ![GitHub 发布页的 Assets 列表，第三项是便携版，第四项是安装版](assets/release-downloads.png)
 
 | 文件 | 用途 |
 | --- | --- |
-| [WheelStudio-2.0.0-win-x64-setup.exe](https://github.com/TrLover1029/WheelStudio/releases/download/v2.0.0/WheelStudio-2.0.0-win-x64-setup.exe) | Windows 10 / 11 64 位安装包，安装前先关闭桌面程序 |
-| [WheelStudio-2.0.0-win-x64-portable.zip](https://github.com/TrLover1029/WheelStudio/releases/download/v2.0.0/WheelStudio-2.0.0-win-x64-portable.zip) | 完整解压后运行「转盘工坊.exe」 |
-| [WheelStudio-2.0.0-demo.mp4](https://github.com/TrLover1029/WheelStudio/releases/download/v2.0.0/WheelStudio-2.0.0-demo.mp4) | 约 29 秒的分支操作演示，带中文字幕 |
-| [SHA256SUMS.txt](https://github.com/TrLover1029/WheelStudio/releases/download/v2.0.0/SHA256SUMS.txt) | 上述三个文件的 SHA-256 校验值 |
+| [WheelStudio-2.0.0-win-x64-setup.exe](https://github.com/TrLover1029/WheelStudio/releases/download/v2.0.0-help/WheelStudio-2.0.0-win-x64-setup.exe) | Windows 10 / 11 64 位安装包，安装前先关闭桌面程序 |
+| [WheelStudio-2.0.0-win-x64-portable.zip](https://github.com/TrLover1029/WheelStudio/releases/download/v2.0.0-help/WheelStudio-2.0.0-win-x64-portable.zip) | 完整解压后运行「转盘工坊.exe」 |
+| [WheelStudio-2.0.0-demo.mp4](https://github.com/TrLover1029/WheelStudio/releases/download/v2.0.0-help/WheelStudio-2.0.0-demo.mp4) | 约 29 秒的分支操作演示，带中文字幕 |
+| [SHA256SUMS.txt](https://github.com/TrLover1029/WheelStudio/releases/download/v2.0.0-help/SHA256SUMS.txt) | 上述三个文件的 SHA-256 校验值 |
 
 ### 2. 运行前先看安全提示
 
@@ -60,7 +62,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath ".\WheelStudio-2.0.0-win-x64-setup.e
 Get-FileHash -Algorithm SHA256 -LiteralPath ".\WheelStudio-2.0.0-win-x64-portable.zip"
 ```
 
-3. 在[本版校验清单](https://github.com/TrLover1029/WheelStudio/releases/download/v2.0.0/SHA256SUMS.txt)中找到同名文件，逐位比较输出的 `Hash` 和清单里的 64 位值，字母大小写不影响结果。若下载时文件被重命名，请在命令中填写实际文件名。
+3. 在[本版校验清单](https://github.com/TrLover1029/WheelStudio/releases/download/v2.0.0-help/SHA256SUMS.txt)中找到同名文件，逐位比较输出的 `Hash` 和清单里的 64 位值，字母大小写不影响结果。若下载时文件被重命名，请在命令中填写实际文件名。
 
 校验一致表明文件内容与发布清单相符。它不能验证发布者身份，也不能保证软件没有风险。
 
