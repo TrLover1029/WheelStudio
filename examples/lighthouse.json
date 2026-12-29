@@ -1,0 +1,204 @@
+{
+  "theme": "雾海灯塔的最后一夜",
+  "mode": "local",
+  "branching": true,
+  "routeId": "root",
+  "routeName": "守灯人",
+  "stage": "done",
+  "rounds": [
+    {
+      "question": "暴风雨前，你在灯塔捡到了什么？",
+      "options": [
+        {
+          "label": "漂流瓶",
+          "weight": 30
+        },
+        {
+          "label": "半张海图",
+          "weight": 24
+        },
+        {
+          "label": "旧怀表",
+          "weight": 18
+        },
+        {
+          "label": "船票",
+          "weight": 12
+        },
+        {
+          "label": "铜钥匙",
+          "weight": 10
+        },
+        {
+          "label": "航海日志",
+          "weight": 6
+        }
+      ],
+      "hit": 1
+    },
+    {
+      "question": "雾里传来三声短笛，你怎么回应？",
+      "options": [
+        {
+          "label": "点亮塔灯",
+          "weight": 30
+        },
+        {
+          "label": "驾船出海",
+          "weight": 24
+        },
+        {
+          "label": "敲响铜钟",
+          "weight": 18
+        },
+        {
+          "label": "升起信旗",
+          "weight": 12
+        },
+        {
+          "label": "发出电报",
+          "weight": 10
+        },
+        {
+          "label": "吹响海螺",
+          "weight": 6
+        }
+      ],
+      "hit": 0
+    },
+    {
+      "question": "天亮时，谁敲响了塔门？",
+      "options": [
+        {
+          "label": "老船长",
+          "weight": 30
+        },
+        {
+          "label": "失踪的姐姐",
+          "weight": 24
+        },
+        {
+          "label": "送信人",
+          "weight": 18
+        },
+        {
+          "label": "灯塔学徒",
+          "weight": 12
+        },
+        {
+          "label": "小渔夫",
+          "weight": 10
+        },
+        {
+          "label": "无人敲门",
+          "weight": 6
+        }
+      ],
+      "hit": 1
+    }
+  ],
+  "story": "你把半张海图贴在灯罩上。光柱扫过暗礁，照亮了一条潮水下的小路。天刚亮，姐姐在门外摊开另一半海图。她笑着说：“这一次，换我来守灯。”",
+  "worlds": [
+    {
+      "routeId": "sea",
+      "parentId": "root",
+      "forkRound": 2,
+      "routeName": "追雾者",
+      "origin": "守灯人 · 第 2 轮 → 驾船出海",
+      "stage": "done",
+      "rounds": [
+        {
+          "question": "暴风雨前，你在灯塔捡到了什么？",
+          "options": [
+            {
+              "label": "漂流瓶",
+              "weight": 30
+            },
+            {
+              "label": "半张海图",
+              "weight": 24
+            },
+            {
+              "label": "旧怀表",
+              "weight": 18
+            },
+            {
+              "label": "船票",
+              "weight": 12
+            },
+            {
+              "label": "铜钥匙",
+              "weight": 10
+            },
+            {
+              "label": "航海日志",
+              "weight": 6
+            }
+          ],
+          "hit": 1
+        },
+        {
+          "question": "雾里传来三声短笛，你怎么回应？",
+          "options": [
+            {
+              "label": "点亮塔灯",
+              "weight": 30
+            },
+            {
+              "label": "驾船出海",
+              "weight": 24
+            },
+            {
+              "label": "敲响铜钟",
+              "weight": 18
+            },
+            {
+              "label": "升起信旗",
+              "weight": 12
+            },
+            {
+              "label": "发出电报",
+              "weight": 10
+            },
+            {
+              "label": "吹响海螺",
+              "weight": 6
+            }
+          ],
+          "hit": 1
+        },
+        {
+          "question": "穿过浓雾，船停在哪里？",
+          "options": [
+            {
+              "label": "白沙湾",
+              "weight": 30
+            },
+            {
+              "label": "珊瑚礁",
+              "weight": 24
+            },
+            {
+              "label": "沉船墓地",
+              "weight": 18
+            },
+            {
+              "label": "无名岛",
+              "weight": 12
+            },
+            {
+              "label": "旧码头",
+              "weight": 10
+            },
+            {
+              "label": "海上集市",
+              "weight": 6
+            }
+          ],
+          "hit": 3
+        }
+      ],
+      "story": "你沿着半张海图驶进雾里。无名岛上，那座早已熄灭的灯塔突然亮了起来。你靠岸才发现，三声短笛来自一只学会了求救的鹦鹉。它守着一船等待回家的水手。"
+    }
+  ]
+}

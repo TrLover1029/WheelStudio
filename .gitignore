@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/assets/
+!/assets/main.png
+!/assets/branches.png
+!/assets/wheel.png
+!/examples/
+!/examples/lighthouse.json
