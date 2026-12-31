@@ -2,7 +2,7 @@
 
 **把一次抽签变成一段可以回头改写的故事。**
 
-[**下载 Windows 版**](https://github.com/TrLover1029/WheelStudio/releases/latest) · [图文安装与安全提示](#windows-安装指南) · [国内镜像](https://www.modelscope.cn/studios/xuzijun0987/zhuanpan-studio?mode=full&v=200i) · [公网版](https://zhuanpan-studio.velvetclover32.chatgpt.site/?v=200i) · [双结局示例](examples/lighthouse.json) · [版本记录](CHANGELOG.md)
+[**下载 Windows 版**](https://github.com/TrLover1029/WheelStudio/releases/latest) · [图文安装与安全提示](#windows-安装指南) · [国内镜像](https://www.modelscope.cn/studios/xuzijun0987/zhuanpan-studio?mode=full&v=200p) · [公网版](https://zhuanpan-studio.velvetclover32.chatgpt.site/?v=200p) · [双结局示例](examples/lighthouse.json) · [版本记录](CHANGELOG.md)
 
 暴风雨前，你在灯塔捡到了半张海图。雾里传来三声短笛，你会点亮塔灯，还是驾船出海？
 
@@ -13,6 +13,14 @@
 **第一次玩？** 首次打开会自动进入三步新手教程。跟着高亮提示试转、确认结果，再选下一题。点「跳过教程」或按 Esc 随时退出。已有存档时直接恢复进度。
 
 打开顶部问号「帮助」，在「新手互动教程」里点「开始教程」，可以练习调整权重并转出第一轮、创建新分支或准备导出视频。练习不会修改正式存档、调用 AI 或生成视频。
+
+## 多套 API 与免费 AI 协作
+
+打开「API 配置」保存多个接口和模型，也可以复制现有方案后改模型。从主页的出题方式切换方案。每套密钥都可以单独选择是否记住，共用设备请勿勾选。Windows 使用当前账户加密，网页和手机端使用本地加密存储。同一站点的脚本可在此浏览器使用已保存的密钥。密钥不会随 JSON 存档导出。
+
+不想使用 API 时，在「新建主题」选择「免费 AI 网页协作」。复制提示词到自己选择的 AI 网站或应用，再粘贴回复，预览后使用。发送前检查故事内容，服务额度由所选平台决定。
+
+**Android 体验版 2** 已支持资源版本 2。进入「我的 → 版本更新」检查更新，保存进度后重启。随后在「我的」中管理 API 方案、查看计费或使用免费 AI 协作。
 
 ## 试一试《雾海灯塔的最后一夜》
 
@@ -31,20 +39,20 @@
 
 ## Windows 安装指南
 
-适用于 Windows 10 / 11（64 位）。想先试用？打开[国内镜像](https://www.modelscope.cn/studios/xuzijun0987/zhuanpan-studio?mode=full&v=200i)即可，无需安装。
+适用于 Windows 10 / 11（64 位）。想先试用？打开[国内镜像](https://www.modelscope.cn/studios/xuzijun0987/zhuanpan-studio?mode=full&v=200p)即可，无需安装。
 
 ### 1. 选一个 Windows 下载包
 
-打开 [2.0.0 发布页](https://github.com/TrLover1029/WheelStudio/releases/tag/v2.0.0-interactive)，展开 **Assets**。需要桌面快捷方式就选 **setup.exe**，免安装选 **portable.zip**，二选一即可。下图最下面的两项 **Source code** 仅包含展示仓库资料，不能用来安装。
+打开 [2.0.0 发布页](https://github.com/TrLover1029/WheelStudio/releases/tag/v2.0.0-profiles)，展开 **Assets**。需要桌面快捷方式就选 **setup.exe**，免安装选 **portable.zip**，二选一即可。下图最下面的两项 **Source code** 仅包含展示仓库资料，不能用来安装。
 
 ![GitHub 发布页的 Assets 列表，第三项是便携版，第四项是安装版](assets/release-downloads.png)
 
 | 文件 | 用途 |
 | --- | --- |
-| [WheelStudio-2.0.0-win-x64-setup.exe](https://github.com/TrLover1029/WheelStudio/releases/download/v2.0.0-interactive/WheelStudio-2.0.0-win-x64-setup.exe) | Windows 10 / 11 64 位安装包，安装前先关闭桌面程序 |
-| [WheelStudio-2.0.0-win-x64-portable.zip](https://github.com/TrLover1029/WheelStudio/releases/download/v2.0.0-interactive/WheelStudio-2.0.0-win-x64-portable.zip) | 完整解压后运行「转盘工坊.exe」 |
-| [WheelStudio-2.0.0-demo.mp4](https://github.com/TrLover1029/WheelStudio/releases/download/v2.0.0-interactive/WheelStudio-2.0.0-demo.mp4) | 约 29 秒的分支操作演示，带中文字幕 |
-| [SHA256SUMS.txt](https://github.com/TrLover1029/WheelStudio/releases/download/v2.0.0-interactive/SHA256SUMS.txt) | 上述三个文件的 SHA-256 校验值 |
+| [WheelStudio-2.0.0-win-x64-setup.exe](https://github.com/TrLover1029/WheelStudio/releases/download/v2.0.0-profiles/WheelStudio-2.0.0-win-x64-setup.exe) | Windows 10 / 11 64 位安装包，安装前先关闭桌面程序 |
+| [WheelStudio-2.0.0-win-x64-portable.zip](https://github.com/TrLover1029/WheelStudio/releases/download/v2.0.0-profiles/WheelStudio-2.0.0-win-x64-portable.zip) | 完整解压后运行「转盘工坊.exe」 |
+| [WheelStudio-2.0.0-demo.mp4](https://github.com/TrLover1029/WheelStudio/releases/download/v2.0.0-profiles/WheelStudio-2.0.0-demo.mp4) | 约 29 秒的分支操作演示，带中文字幕 |
+| [SHA256SUMS.txt](https://github.com/TrLover1029/WheelStudio/releases/download/v2.0.0-profiles/SHA256SUMS.txt) | 上述三个文件的 SHA-256 校验值 |
 
 ### 2. 运行前先看安全提示
 
@@ -64,7 +72,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath ".\WheelStudio-2.0.0-win-x64-setup.e
 Get-FileHash -Algorithm SHA256 -LiteralPath ".\WheelStudio-2.0.0-win-x64-portable.zip"
 ```
 
-3. 在[本版校验清单](https://github.com/TrLover1029/WheelStudio/releases/download/v2.0.0-interactive/SHA256SUMS.txt)中找到同名文件，逐位比较输出的 `Hash` 和清单里的 64 位值，字母大小写不影响结果。若下载时文件被重命名，请在命令中填写实际文件名。
+3. 在[本版校验清单](https://github.com/TrLover1029/WheelStudio/releases/download/v2.0.0-profiles/SHA256SUMS.txt)中找到同名文件，逐位比较输出的 `Hash` 和清单里的 64 位值，字母大小写不影响结果。若下载时文件被重命名，请在命令中填写实际文件名。
 
 校验一致表明文件内容与发布清单相符。它不能验证发布者身份，也不能保证软件没有风险。
 
@@ -75,7 +83,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath ".\WheelStudio-2.0.0-win-x64-portabl
 **安装版（推荐）**
 
 1. 升级前，在「我的存档」里导出重要存档，再退出正在运行的转盘工坊。
-2. 双击下载的 `WheelStudio-2.0.0-win-x64-setup.exe`。如果仅出现 SmartScreen 的未识别应用提示，可点「更多信息」查看文件名。只有在确认来源、校验一致且信任该程序后，才选择「仍要运行」。不确定时请取消，改用[网页版](https://zhuanpan-studio.velvetclover32.chatgpt.site/?v=200i)。
+2. 双击下载的 `WheelStudio-2.0.0-win-x64-setup.exe`。如果仅出现 SmartScreen 的未识别应用提示，可点「更多信息」查看文件名。只有在确认来源、校验一致且信任该程序后，才选择「仍要运行」。不确定时请取消，改用[网页版](https://zhuanpan-studio.velvetclover32.chatgpt.site/?v=200p)。
 3. 在下图的安装向导中点击右下角的「安装」。安装完成后点击「完成」，从桌面或开始菜单打开「转盘工坊」。
 
 ![转盘工坊安装向导，底部有安装和取消两个按钮](assets/install-welcome.png)
